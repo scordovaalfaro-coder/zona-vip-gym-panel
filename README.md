@@ -20,6 +20,22 @@ Panel web para que la administración de un gimnasio registre socios, pagos y cl
 - No hay cuenta para socios: el sistema es de uso interno, solo para administración.
 - No hay reservas en línea ni pasarela de pagos.
 
+## Capturas
+
+Tomadas en local con datos de demostración inventados, no con información real del gimnasio.
+
+| Panel | Socios |
+|---|---|
+| ![Panel principal](docs/capturas/panel.jpg) | ![Socios y membresías](docs/capturas/socios.jpg) |
+
+| Finanzas | Acceso |
+|---|---|
+| ![Finanzas](docs/capturas/finanzas.jpg) | ![Inicio de sesión](docs/capturas/login.jpg) |
+
+**En el celular:**
+
+![Vista móvil: panel, socios y finanzas](docs/capturas/movil.jpg)
+
 ## Arquitectura
 
 ```mermaid
@@ -43,7 +59,7 @@ flowchart LR
 
 ## Revisión de seguridad (16/12/2026)
 
-Antes de publicar el repositorio se hizo una revisión con apoyo de IA (Claude) y se corrigió: el servidor exponía su propio código fuente, había secretos JWT y una contraseña de admin por defecto, el login revelaba qué correos existen y no limitaba los intentos, y los reportes usaban la fecha UTC (después de las 7 p. m. en Lima, los pagos del día no aparecían en "hoy"). Todo se verificó contra un PostgreSQL local.
+Antes de publicar el repositorio se hizo una revisión de seguridad y se corrigió: el servidor exponía su propio código fuente, había secretos JWT y una contraseña de admin por defecto, el login revelaba qué correos existen y no limitaba los intentos, y los reportes usaban la fecha UTC (después de las 7 p. m. en Lima, los pagos del día no aparecían en "hoy"). Todo se verificó contra un PostgreSQL local.
 
 ## Ejecutar en local
 
@@ -73,7 +89,7 @@ zona-vip-gym-panel/
 
 ## Autor
 
-Desarrollado por Bryan Córdova con apoyo de IA (Claude) para la escritura del código. La revisión de seguridad y las correcciones del 16/12/2026 también se hicieron con Claude.
+Desarrollado por Bryan Córdova, con asistentes de IA como herramienta de desarrollo.
 
 
 Bryan Córdova — Estudiante de Ingeniería de Software (UPC) · [GitHub](https://github.com/scordovaalfaro-coder)

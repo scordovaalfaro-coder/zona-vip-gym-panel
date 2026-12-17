@@ -82,7 +82,7 @@ async function renderDashboard() {
           <td>${m.concepto}</td>
           <td>${m.metodo}</td>
           <td>${formatDate(m.fecha_pago)}</td>
-          <td>—</td>
+          <td>${formatDate(m.fecha_vence)}</td>
           <td><strong>S/ ${formatPrice(m.monto)}</strong></td>
           <td><span class="tag ${tagClass(m.estado)}">${m.estado}</span></td>
         </tr>

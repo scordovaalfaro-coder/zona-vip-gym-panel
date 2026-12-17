@@ -1427,6 +1427,9 @@ table tbody tr:hover { background: var(--gray-soft); }
 /* ========================================
    RESPONSIVE
    ======================================== */
+/* Etiqueta corta del menú: solo se muestra en móvil (ver media queries) */
+.sidebar__nav a .mobile-label { display: none; }
+
 @media (max-width: 1024px) {
   .hero__inner { grid-template-columns: 1fr; }
   .hero__visual { height: 400px; }

@@ -88,14 +88,14 @@
 
         <div class="panel">
           <div class="panel__head">
-            <h3>Reservas recientes</h3>
-            <button class="btn btn-outline btn-sm" onclick="switchTab('reservas')">Ver todas</button>
+            <h3>Pagos recientes</h3>
+            <button class="btn btn-outline btn-sm" onclick="switchTab('matriculas')">Ver todos</button>
           </div>
           <div class="table-wrap">
             <table>
               <thead>
                 <tr>
-                  <th>ID</th><th>Usuario</th><th>Clase</th><th>Instructor</th><th>Fecha/Hora</th><th>Lugares</th><th>Monto</th><th>Estado</th>
+                  <th>ID</th><th>Socio</th><th>Plan</th><th>Método</th><th>Pago</th><th>Vence</th><th>Monto</th><th>Estado</th>
                 </tr>
               </thead>
               <tbody id="dash-reservas-body"></tbody>
@@ -109,7 +109,7 @@
             <div id="planes-chart"></div>
           </div>
           <div class="panel">
-            <div class="panel__head"><h3>Clases más solicitadas</h3></div>
+            <div class="panel__head"><h3>Ventas extra del mes</h3></div>
             <div id="clases-chart"></div>
           </div>
         </div>
