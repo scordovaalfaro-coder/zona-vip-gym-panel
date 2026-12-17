@@ -4,7 +4,7 @@ Panel web para que la administración de un gimnasio registre socios, pagos y cl
 
 **Stack:** Node.js · Express · PostgreSQL (Supabase) · JWT · bcrypt · HTML/CSS/JS sin framework · Railway
 
-[Demo](#) · [Capturas](#capturas) · [Despliegue](docs/DEPLOY.md)
+[Despliegue](docs/DEPLOY.md) · [Revisión de seguridad](#revisión-de-seguridad-16122026)
 
 ## Qué hace (implementado)
 
@@ -48,8 +48,8 @@ Antes de publicar el repositorio se hizo una revisión con apoyo de IA (Claude) 
 ## Ejecutar en local
 
 ```bash
-git clone https://github.com/scordovaalfaro-coder/zona-vip-gym.git
-cd zona-vip-gym
+git clone https://github.com/scordovaalfaro-coder/zona-vip-gym-panel.git
+cd zona-vip-gym-panel
 npm install
 cp .env.example .env   # completa DATABASE_URL, JWT_SECRET y ADMIN_PASSWORD
 npm start              # http://localhost:3000
@@ -60,6 +60,7 @@ Para un PostgreSQL local sin SSL añade `DATABASE_SSL=false` en `.env`.
 ## Estructura
 
 ```
+zona-vip-gym-panel/
 ├── server.js          # arranque de Express, rutas y archivos estáticos
 ├── config.js          # variables de entorno validadas al iniciar
 ├── db.js              # conexión, creación de tablas y admin inicial
@@ -69,10 +70,6 @@ Para un PostgreSQL local sin SSL añade `DATABASE_SSL=false` en `.env`.
 ├── public/            # frontend (único directorio accesible desde el navegador)
 └── docs/DEPLOY.md     # guía de despliegue en Supabase + Railway
 ```
-
-## Capturas
-
-[Login] · [Dashboard] · [Socios] · [Finanzas]
 
 ## Autor
 
